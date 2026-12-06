@@ -12,7 +12,7 @@
     "start": "wrangler dev"
   },
   "devDependencies": {
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.169.1"
   },
   "allowScripts": {
     "esbuild": true,
