@@ -2,16 +2,19 @@
   "name": "art",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
   "engines": {
     "node": ">=24"
   },
   "scripts": {
-    "check": "wrangler deploy --dry-run",
-    "deploy": "wrangler deploy",
-    "dev": "wrangler dev",
-    "start": "wrangler dev"
+    "build": "cf build",
+    "check": "cf build && cf deploy --prebuilt --dry-run",
+    "deploy": "cf deploy",
+    "dev": "cf dev",
+    "start": "cf dev"
   },
   "devDependencies": {
+    "cf": "^1.2.0",
     "wrangler": "^4.168.0"
   },
   "allowScripts": {
